@@ -53,6 +53,6 @@ You can install all dependencies via:
 
 ```bash
 pip install -r requirements.txt
-
+```
 📝 Conclusion
 This project demonstrates how unsupervised models like Isolation Forest and One-Class SVM can detect rare fraudulent transactions in highly imbalanced datasets. Insights and visualizations highlight deviations in transaction patterns that can be used for fraud monitoring in real-world applications.
